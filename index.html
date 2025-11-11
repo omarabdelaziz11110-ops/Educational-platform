@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة أحمد إبراهيم - فيزياء</title>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="cosmic-canvas"></canvas>
+
+    <div class="content-wrapper">
+        <header class="site-header">
+            <div class="container">
+                <div class="logo">
+                    <a href="#hero">أحمد إبراهيم</a>
+                </div>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="#hero" class="nav-link">الرئيسية</a></li>
+                        <li><a href="#about" class="nav-link">عن المدرس</a></li>
+                        <li><a href="#courses" class="nav-link">الدورات</a></li>
+                        <li><a href="#community-feed" class="nav-link">المجتمع</a></li>
+                        <li><a href="#contact" class="nav-link">تواصل معنا</a></li>
+                    </ul>
+                </nav>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </header>
+
+        <section id="hero" class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="animate-fade-up">مستقبلك في **الفيزياء** من هنا.</h1>
+                    <p class="animate-fade-up animate-delay-1">مع المهندس **أحمد إبراهيم**</p>
+                    <a href="#courses" class="btn btn-primary animate-fade-up animate-delay-2">اكتشف المسار الصحيح</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section section">
+            <div class="container">
+                <h2 class="animate-on-scroll">عن المهندس أحمد إبراهيم</h2>
+                <div class="about-content animate-on-scroll animate-delay-1">
+                    <div class="about-image">
+                        <img src="./AHMED2.jpg" alt="صورة المهندس أحمد إبراهيم">
+                    </div>
+                    <div class="about-text">
+                        <p>المهندس **أحمد إبراهيم**، خريج كلية الهندسة **قسم هندسة باور**، ومدرس فيزياء متميز بخبرة تزيد عن 5 سنوات في تبسيط المفاهيم الفيزيائية المعقدة.</p>
+                        <p>يتميز المهندس أحمد بأسلوبه الفريد في الشرح الذي يربط النظرية بالتطبيقات العملية، مما يساعد الطلاب على فهم المادة بعمق وشغف. أكثر من 5000 طالب حققوا أعلى الدرجات وأحبوا الفيزياء بفضل المناهج التفاعلية التي يقدمها.</p>
+                        <p>هدفه ليس فقط إنجاح الطلاب في الامتحانات، بل بناء جيل واعٍ ومحب للعلم ومستعد للتحديات المستقبلية.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="courses" class="courses-section section">
+            <div class="container">
+                <h2 class="animate-on-scroll">دوراتنا الاحترافية</h2>
+                <div class="courses-grid">
+                    <div class="course-card animate-on-scroll">
+                        <i class="fas fa-atom course-icon"></i>
+                        <h3>فيزياء عامة</h3>
+                        <p>أساسيات الفيزياء للمبتدئين.</p>
+                        <a href="#" class="btn btn-secondary book-course-btn" data-course="general-physics">عرض الدورة</a>
+                    </div>
+                    <div class="course-card animate-on-scroll animate-delay-1">
+                        <i class="fas fa-bolt course-icon"></i>
+                        <h3>كهرباء ومغناطيسية</h3>
+                        <p>دورة متخصصة في مبادئ الكهرباء.</p>
+                        <a href="#" class="btn btn-secondary book-course-btn" data-course="electromagnetism">عرض الدورة</a>
+                    </div>
+                    <div class="course-card animate-on-scroll animate-delay-2">
+                        <i class="fas fa-rocket course-icon"></i>
+                        <h3>فيزياء حديثة</h3>
+                        <p>تعمق في عالم النسبية وميكانيكا الكم.</p>
+                        <a href="#" class="btn btn-secondary book-course-btn" data-course="modern-physics">عرض الدورة</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="community-feed" class="section">
+            <div class="container">
+                <h2 class="animate-on-scroll">مجتمع الفيزياء</h2>
+                <p class="animate-on-scroll animate-delay-1">شارك أفكارك وأسئلتك مع زملائك.</p>
+                <div class="community-grid animate-on-scroll animate-delay-2">
+                    <div class="post-input-card">
+                        <h3>انشر فكرة أو سؤال</h3>
+                        <textarea placeholder="ماذا يدور في ذهنك؟" id="post-text"></textarea>
+                        <button class="btn btn-primary" id="submit-post-btn">نشر</button>
+                    </div>
+                    
+                    <div id="posts-container" class="posts-container">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="leaderboard" class="section">
+            <div class="container">
+                <h2 class="animate-on-scroll">لوحة الشرف</h2>
+                <p class="animate-on-scroll animate-delay-1">أعلى 5 طلاب في الامتحانات الأخيرة.</p>
+                <div id="leaderboard-list" class="leaderboard-list animate-on-scroll animate-delay-2">
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section section">
+            <div class="container">
+                <h2 class="animate-on-scroll">تواصل معنا الآن</h2>
+                <div class="contact-grid animate-on-scroll animate-delay-1">
+                    <div class="contact-card contact-form-card">
+                        <h3>أرسل رسالتك</h3>
+                        <form class="contact-form">
+                            <div class="input-group">
+                                <label for="name"><i class="fas fa-user"></i></label>
+                                <input type="text" id="name" placeholder="اسمك الكامل" required>
+                            </div>
+                            <div class="input-group">
+                                <label for="email"><i class="fas fa-envelope"></i></label>
+                                <input type="email" id="email" placeholder="بريدك الإلكتروني" required>
+                            </div>
+                            <div class="input-group">
+                                <label for="phone"><i class="fas fa-phone-alt"></i></label>
+                                <input type="tel" id="phone" placeholder="رقم هاتفك (إجباري)" required>
+                            </div>
+                            <div class="input-group">
+                                <label for="message"><i class="fas fa-comment-dots"></i></label>
+                                <textarea id="message" rows="4" placeholder="رسالتك" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">أرسل الرسالة</button>
+                        </form>
+                    </div>
+                    <div class="contact-card contact-info-card">
+                        <h3>بيانات التواصل</h3>
+                        <div class="info-item">
+                            <i class="fas fa-envelope-open-text contact-icon"></i>
+                            <span>contact@ahmed-ibraheem.com</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone-alt contact-icon"></i>
+                            <span>+201XXXXXXXXXX</span>
+                        </div>
+                        <div class="whatsapp-btn-container">
+                            <a href="https://wa.me/201XXXXXXXXXX" target="_blank" class="btn whatsapp-btn">
+                                <i class="fab fa-whatsapp"></i> تواصل عبر الواتساب
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <div class="container">
+                <p>&copy; 2025 المهندس أحمد إبراهيم. جميع الحقوق محفوظة.</p>
+            </div>
+        </footer>
+    </div>
+    
+    <div id="booking-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h3>حجز دورة</h3>
+            <form id="booking-form">
+                <div class="input-group">
+                    <label for="modal-name"><i class="fas fa-user"></i></label>
+                    <input type="text" id="modal-name" placeholder="اسمك الكامل" required>
+                </div>
+                <div class="input-group">
+                    <label for="modal-phone"><i class="fas fa-phone-alt"></i></label>
+                    <input type="tel" id="modal-phone" placeholder="رقم هاتفك (إجباري)" required>
+                </div>
+                <div class="input-group">
+                    <label for="modal-email"><i class="fas fa-envelope"></i></label>
+                    <input type="email" id="modal-email" placeholder="بريدك الإلكتروني" required>
+                </div>
+                <div class="input-group">
+                    <label for="payment-method"><i class="fas fa-wallet"></i></label>
+                    <select id="payment-method" required>
+                        <option value="">اختار طريقة الدفع</option>
+                        <option value="visa">فيزا / ماستركارد</option>
+                        <option value="vodafone-cash">فودافون كاش</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary">تأكيد الحجز</button>
+            </form>
+        </div>
+    </div>
+    
+    <script src="main.js"></script>
+</body>
+</html>
